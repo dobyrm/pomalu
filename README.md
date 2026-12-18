@@ -30,3 +30,33 @@ Meaning little by little or at a steady, unhurried pace, it is designed to help 
 2. **My OKRs** — An overview of active, paused, completed, and dropped goals where you can pin your main focus goal and update Key Result progress.
 3. **Create / Edit Goal** — A fast, distraction-free flow to define a goal, its Key Results, and an initial microstep.
 4. **Reset (Check-in)** — A quick way to get unstuck with a new microstep—or cleanly pause or close a goal.
+
+## Development
+
+Before completing changes to Dart or Flutter code, run:
+
+```sh
+dart format --output=none --set-exit-if-changed .
+flutter analyze
+flutter test
+```
+
+## Running App
+
+1. List available emulators:
+
+```sh
+flutter emulators
+```
+
+2. Launch an emulator (replace `<emulator_id>` with an ID from the previous step):
+
+```sh
+flutter emulators --launch <emulator_id>
+```
+
+3. Run the app:
+
+```sh
+flutter run
+```
